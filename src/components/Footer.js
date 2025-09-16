@@ -6,10 +6,8 @@ const Footer =()=>{
             <div className="footer-section">
               <h4>Thông Tin Liên Hệ</h4>
               <ul>
-                <li>Email: +phanminhtri15042004@gmail.com <br></br>
-                +masterbtk016@gmail.com</li>
-                <li>Điện thoại: +0362 977 916 <br></br>
-                +0769 844 837</li>
+                <li>Email: masterbtk016@gmail.com</li>
+                <li>Điện thoại: 0769 844 837</li>
                 <li>Địa chỉ: Đại học Nguyễn Tất Thành, Quận 12, An Phú Đông</li>
               </ul>
             </div>

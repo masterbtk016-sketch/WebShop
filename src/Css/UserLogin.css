@@ -1,0 +1,24 @@
+.login form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .login input {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+  }
+  
+  .login button {
+    padding: 10px;
+    background-color: #ff5733;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .login button:hover {
+    background-color: #ff3d00;
+  }
+  

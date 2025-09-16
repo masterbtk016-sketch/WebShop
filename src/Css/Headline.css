@@ -1,0 +1,30 @@
+.banner-container {
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+    width: 100%; 
+    background-color: #333; 
+    padding: 20px 0; 
+    overflow: hidden;
+    background-image: url('../components/image/banner.jpg');
+}
+
+.marquee {
+    white-space: nowrap; 
+    color: white;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    animation: marquee-animation 10s linear infinite;
+}
+.marquee:hover{
+    color: red;
+}
+
+@keyframes marquee-animation {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
